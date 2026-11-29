@@ -1,0 +1,14 @@
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 12.6px;
+  background: #0a0f0d;
+  color: #e7e8e3;
+}

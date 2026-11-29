@@ -1,0 +1,227 @@
+/* Visual contract: jumang-ui-design references; scoped to the forest application. */
+:root { --platform-page-bg:#f2f6f2; --platform-surface:#fff; --platform-surface-muted:#f7faf7; --platform-border:#dce7dd; --platform-text:#263a2c; --platform-text-muted:#718276; --platform-primary:#6f8f5f; --platform-control-h:29px; }
+.jumang-app { height:100dvh; min-height:0; letter-spacing:0; }
+.jumang-app .shell-body { overflow:hidden; }
+.jumang-app .side-nav { width:216px; padding:20px 12px 18px; background:linear-gradient(180deg,#0d2c1d,#06100c 34%,#040b08); box-shadow:inset -1px 0 rgba(190,255,210,.08); border:0; transition:width .3s; }
+.jumang-app .side-nav__back { height:24px; min-height:24px; margin:0 0 10px 4px; padding:0 6px; gap:4px; color:#b7d0c0; font-size:12px; font-weight:500; border-radius:6px; }
+.jumang-app .side-nav__back:hover { background:rgba(231,232,227,.1); color:#fff; }
+.jumang-app .side-nav__brand { gap:12px; padding:0 8px 16px; }
+.jumang-app .side-nav__logo { width:46px; height:46px; }
+.jumang-app .side-nav__title { font-size:14px; line-height:1.35; color:#f3fbf4; }
+.jumang-app .side-nav__subtitle { margin-top:4px; font-size:10.5px; color:#8dbfa1; letter-spacing:0; }
+.jumang-app .side-nav__section-label { font-size:10.5px; font-weight:500; color:#8dbfa1; letter-spacing:0; padding-inline:12px; }
+.jumang-app .side-nav__item { min-height:38px; padding:8px 12px; border:0; border-radius:7px; font-size:12.6px; font-weight:500; color:#9ca39a; }
+.jumang-app .side-nav__item:hover { background:rgba(231,232,227,.06); color:#e7e8e3; }
+.jumang-app .side-nav__item.is-active { background:rgba(231,232,227,.12); color:#e7e8e3; box-shadow:inset 4px 0 #a8ccaf; }
+.jumang-app .side-nav__item.is-active::before { display:none; }
+.jumang-app .side-nav__icon { color:#a8ccaf; }
+.jumang-app .nav-collapse { position:absolute; top:104px; left:206px; z-index:35; width:20px; height:48px; display:grid; place-items:center; padding:0; border:1px solid rgba(190,255,210,.12); border-radius:12px; background:#111815; color:#a8ccaf; cursor:pointer; transition:left .3s; }
+.jumang-app .nav-collapse:hover { background:#18221d; }
+.jumang-app .top-bar { height:68px; padding:0 30px; background:#0d2419; border-bottom:1px solid rgba(190,255,210,.1); backdrop-filter:none; }
+.jumang-app .top-bar__title { color:#e5f4e8; font-size:15px; font-weight:600; letter-spacing:0; }
+.jumang-app .top-bar__sub { color:#8fae9a; font-size:12px; }
+.jumang-app .top-bar__right { gap:24px; min-width:0; }
+.jumang-app .top-bar__avatar { width:36px; height:36px; flex:none; background:#6f8f5f; color:#fff; font-size:15px; font-weight:600; }
+.jumang-app .top-bar__user { gap:10px; }
+.jumang-app .top-bar__user-name { font-size:13px; color:#e8f3ea; }
+.jumang-app .top-bar__user-role { font-size:10px; color:#c5d7cb; }
+.jumang-app .top-bar__project-select, .jumang-app .top-bar__new-project { height:29px; }
+.jumang-app.app-shell--collapsed .side-nav { width:72px; padding-inline:8px; background:#0a0f0d; }
+.jumang-app.app-shell--collapsed .nav-collapse { left:62px; }
+.jumang-app.app-shell--collapsed .side-nav__back, .jumang-app.app-shell--collapsed .side-nav__brand > div, .jumang-app.app-shell--collapsed .side-nav__section-label, .jumang-app.app-shell--collapsed .side-nav__label { display:none; }
+.jumang-app.app-shell--collapsed .side-nav__brand { justify-content:center; padding:0 0 24px; }
+.jumang-app.app-shell--collapsed .side-nav__item { justify-content:center; padding-inline:8px; }
+.jumang-app.app-shell--collapsed .side-nav__menu + .side-nav__section-label + .side-nav__menu { margin-top:18px; }
+
+/* Legacy aliases are remapped only inside light business pages. */
+.jumang-app .content--light { --bg-deep:#f2f6f2; --text-on-dark:#263a2c; --text-dim:#718276; --panel:#fff; --glass:#fff; --border-glass:#dce7dd; --color-primary-light:#466b4b; --ai-gold:#8a5d1b; --shadow-panel:0 8px 24px rgba(35,67,44,.05); color:#263a2c; background:#f2f6f2; overflow:hidden; }
+.jumang-app .content--light > .wb { padding:28px 32px 40px; gap:22px; background:#f2f6f2; overflow:auto; }
+.jumang-app .content--light .wb__body { flex:none; min-height:0; align-items:start; gap:22px; }
+.jumang-app .content--light :is(.wb__panel,.wb__foot) { background:#fff; border-color:#dce7dd; border-radius:12px; box-shadow:0 8px 24px rgba(35,67,44,.05); backdrop-filter:none; }
+.jumang-app .content--light .wb__panel { padding:16px 18px; overflow:visible; gap:14px; }
+.jumang-app .content--light > .wb > .wb__panel:first-child { flex:none; }
+.jumang-app .content--light :is(.wb__panel-head h2,.wb__panel > h2) { color:#263a2c; font-size:16px; letter-spacing:0; line-height:1.4; }
+.jumang-app .content--light :is(.archive-head,.agent-context,.cmd__pipeline) { background:transparent; border:0; box-shadow:none; padding:0; }
+.jumang-app .content--light :is(.archive-head,.agent-context,.cmd__pipeline) h2 { font-size:24px; font-weight:700; line-height:1.3; }
+.jumang-app .content--light .wb__sub { font-size:13px; line-height:1.6; }
+.jumang-app .content--light .wb__foot { min-height:0; gap:16px; padding:16px 18px; flex-wrap:wrap; }
+.jumang-app .content--light .wb__foot-note { max-width:100%; flex:1 1 240px; }
+.jumang-app .content--light .wb__foot-actions { min-width:0; flex:1 1 320px; }
+.jumang-app .content--light :is(.stat-cell,.agent-chip,.task-book-result-field,.candidate,.budget-source-card,.budget-preview__stat,.budget-preview-details,.review-issue,.agent-detail-stats > div) { background:#f7faf7; border-color:#dce7dd; box-shadow:none; }
+.jumang-app .content--light :is(.agent-two-column,.scheme-page__overview,.scheme-page__decision-stack) { gap:22px; }
+.jumang-app .content--light .agent-form-grid { gap:18px 12px; }
+.jumang-app .content--light .archive-form__grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 22px; }
+.jumang-app .content--light .archive-field { gap:7px; font-size:12px; font-weight:600; color:#526858; }
+.jumang-app .content--light :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]):not(.ant-input),select,textarea) { min-width:0; max-width:100%; height:29px; padding:0 11px; border:1px solid #d6ddd0; border-radius:7px; background:#fff; color:#263a2c; font:inherit; font-size:12.6px; line-height:27px; color-scheme:light; outline:none; }
+.jumang-app .content--light textarea { height:auto; min-height:88px; padding:8px 11px; line-height:1.55; resize:vertical; }
+.jumang-app .content--light :is(input,select,textarea):focus-visible { border-color:#6f8f5f; box-shadow:0 0 0 3px rgba(134,167,124,.16); }
+.jumang-app .content--light :is(input,textarea)::placeholder { color:#92a198; }
+.jumang-app .content--light :is(input[type=checkbox],input[type=radio]) { accent-color:#6f8f5f; }
+.jumang-app .content--light .wb-btn, body:has(.jumang-app) .ant-modal .wb-btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:29px; padding:4px 12px; line-height:19px; font-size:13px; font-weight:500; border:1px solid #d6ddd0; border-radius:7px; background:#fff; color:#263a2c; box-shadow:none; transform:none; white-space:normal; text-align:center; }
+.jumang-app .content--light .wb-btn:hover, body:has(.jumang-app) .ant-modal .wb-btn:hover { border-color:#6f8f5f; color:#5d7a4f; background:#f7faf7; }
+.jumang-app .content--light .wb-btn.primary, body:has(.jumang-app) .ant-modal .wb-btn.primary { border-color:#6f8f5f; color:#fff; background:#6f8f5f; }
+.jumang-app .content--light .wb-btn.primary:hover, body:has(.jumang-app) .ant-modal .wb-btn.primary:hover { background:#5d7a4f; border-color:#5d7a4f; }
+.jumang-app .content--light .wb-btn:disabled, body:has(.jumang-app) .ant-modal .wb-btn:disabled { color:#a3b0a6; background:#f3f6f2; border-color:#e1e8e1; opacity:1; cursor:not-allowed; }
+.jumang-app .content--light .wb-btn.danger { color:#a32c2c; border-color:#f0c8c3; }
+.jumang-app .content--light :is(.agent-table,.budget-preview-table) :is(th,td) { padding:14px 16px; border-bottom:1px solid #e8eee8; color:#455a4a; }
+.jumang-app .content--light :is(.agent-table,.budget-preview-table) th { padding:13px 16px; background:#f7faf7; font-size:12px; font-weight:600; color:#536958; }
+.jumang-app .content--light :is(.agent-table,.budget-preview-table) tbody tr:hover { background:#f7faf7; }
+.jumang-app .content--light .ant-table-wrapper .ant-table { color:#455a4a; background:#fff; }
+.jumang-app .content--light .ant-table-wrapper .ant-table-thead > tr > th { background:#f7faf7; color:#536958; padding:13px 16px; font-size:12px; }
+.jumang-app .content--light .ant-table-wrapper .ant-table-tbody > tr > td { padding:14px 16px; border-color:#e8eee8; }
+.jumang-app .content--light .ant-pagination-item { min-width:32px; height:32px; line-height:30px; border:1px solid #d9d9d9; border-radius:6px; }
+.jumang-app .content--light .ant-pagination-item-active { background:#6f8f5f; border-color:#6f8f5f; }
+.jumang-app .content--light .ant-pagination-item-active a { color:#fff; }
+.jumang-app .content--light :is(.wb-row,.data-source-line,.import-quality-block) { border-color:#e8eee8; }
+.jumang-app .content--light :is(.wb-pill,.agent-chip-list span) { color:#5f7f62; background:#edf5ed; border-color:#d6e6d7; }
+.jumang-app .content--light :is(.wb-pill.pass,.wb-pill.done,.wb-pill.complete,.agent-step-track .is-done) { color:#24603c; background:#edf5ed; }
+.jumang-app .content--light :is(.wb-pill.pending,.wb-pill.warn,.wb-pill.watch,.wb-pill.queued,.agent-note,.budget-price-review,.budget-pending-list,.import-scope-summary,.import-area-warning,.agent-chip-list span,.agent-step-track .is-current) { color:#8a5d1b; border-color:#ead7b1; background:#fff8e8; }
+.jumang-app .content--light :is(.wb-pill.fail,.wb-pill.risk,.wb-pill.missing,.wb-toast.is-error) { color:#a32c2c; background:#fff1ef; border-color:#f0c8c3; }
+.jumang-app .content--light :is(.wb-pill.running,.wb-pill.open) { color:#33648a; background:#eef5fb; border-color:#cbdfed; }
+.jumang-app .content--light :is(.wb-toast,.budget-source-card__feedback) { background:#edf5ed; color:#24603c; border-color:#d6e6d7; }
+.jumang-app .content--light :is(.budget-source-card__guide,.budget-pending-list small,.import-scope-summary strong,.task-book-result-field > span em) { color:#8a5d1b; }
+.jumang-app .content--light .agent-risk-mark { color:#a32c2c; background:#fff1ef; }
+.jumang-app .content--light .agent-risk-mark.medium { color:#8a5d1b; background:#fff8e8; }
+.jumang-app .content--light .agent-risk-mark.low { color:#24603c; background:#edf5ed; }
+.jumang-app .content--light .pipe-node { color:#718276; }
+.jumang-app .content--light .pipe-node.is-done { color:#24603c; }
+.jumang-app .content--light .pipe-node.is-current { color:#8a5d1b; }
+.jumang-app .content--light .doc-preview { color:#263a2c; background:#fff; border-color:#dce7dd; }
+.jumang-app .content--light .reviewed-upload-card { background:#fff; border-color:#dce7dd; }
+.jumang-app .content--light .reviewed-upload-card .ant-upload-wrapper .ant-upload-drag { background:#f7faf7; border-color:#cbdccd; }
+.jumang-app .content--light .reviewed-upload-card .ant-upload-text { color:#263a2c; }
+.jumang-app .content--light .reviewed-upload-card .ant-upload-hint { color:#718276; }
+.jumang-app .content--light :is(.export-card,.doc-chapter,.doc-toc,.file-row) { background:#f7faf7; border-color:#dce7dd; }
+.jumang-app .content--light .empty-state { color:#718276; background:transparent; }
+.jumang-app .content--light .empty-state h2 { color:#263a2c; }
+.jumang-app .content--light .agent-status-dot { box-shadow:none; }
+.jumang-app .content--light .agent-status-dot.is-done { background:#6f8f5f; }
+.jumang-app .content--light :is(.agent-chip.status-running .st,.agent-chip.status-done .st) { color:#24603c; }
+.jumang-app :is(.wb__panel h2,.wb__panel-head h2,.stat-cell strong,.portal__stat strong,.top-bar__title) { letter-spacing:0; }
+.jumang-app .content--light :is(.wb__panel-head,.budget-source-card__head,.task-book-result-actions,.agent-filter) { flex-wrap:wrap; }
+
+/* Maps retain their existing geometry, camera, layer and selection behavior. */
+.jumang-app .content--workbench { background:#08110d; }
+.jumang-app .content--workbench .wb { background:#101a15; }
+.jumang-app .content--workbench :is(.wb__panel,.wb__foot,.portal3d__card) { background:rgba(8,25,19,.9); border-color:#263b2b; box-shadow:0 8px 24px rgba(0,0,0,.2); }
+.jumang-app .content--workbench .wb-btn.primary { background:#6f8f5f; color:#fff; }
+.jumang-app .portal3d__drawer { background:#fff; color:#344239; border-color:#e1e9e1; --text-on-dark:#344239; --text-dim:#718276; --color-primary-light:#466b4b; }
+.jumang-app .portal3d__drawer h2 { color:#1c3124; }
+.jumang-app .portal3d__close { color:#6a7c6d; }
+
+/* Body portals share the light theme, including when opened from a map route. */
+body:has(.jumang-app) :is(.ant-modal,.ant-drawer) { --text-dim:#718276; --text-on-dark:#263a2c; color:#263a2c; }
+body:has(.jumang-app) .ant-select-dropdown { padding:4px; border:1px solid #dce7dd; border-radius:8px; background:#fff; box-shadow:0 10px 28px rgba(35,67,44,.14); }
+body:has(.jumang-app) .ant-select-dropdown .ant-select-item { min-height:29px; font-size:12.6px; }
+body:has(.jumang-app) .ant-select-dropdown .ant-select-item-option-selected { background:#edf5ed; color:#466b4b; }
+body:has(.jumang-app) .ant-modal { max-width:calc(100vw - 32px); }
+body:has(.jumang-app) .ant-modal .ant-modal-container { border:1px solid #dce7dd; border-radius:7px; background:#fff; box-shadow:0 20px 60px rgba(35,67,44,.18); }
+body:has(.jumang-app) .ant-modal .ant-modal-body { max-height:calc(100dvh - 220px); overflow:auto; }
+body:has(.jumang-app) .ant-modal .ant-modal-title { font-size:18px; }
+body:has(.jumang-app) .sign-canvas-wrap canvas { max-width:100%; height:auto; touch-action:none; }
+.jumang-app .orch { position:fixed; inset:68px 0 0; z-index:40; }
+.jumang-app .orch__backdrop { background:rgba(36,55,43,.28); }
+.jumang-app .orch__panel { top:0; right:0; bottom:0; width:min(720px,calc(100vw - 72px)); padding:20px 24px; background:#fff; color:#344239; border:1px solid #e1e9e1; border-radius:16px 0 0 16px; box-shadow:-16px 0 42px rgba(42,72,49,.14); backdrop-filter:none; --text-dim:#718276; }
+.jumang-app .orch__head { justify-content:flex-start; align-items:center; padding-bottom:16px; border-bottom:1px solid #e3ebe3; }
+.jumang-app .orch__head strong { font-size:16px; color:#1c3124; }
+.jumang-app .orch__close { order:-1; width:29px; height:29px; padding:0; border:0; color:#6a7c6d; background:transparent; display:grid; place-items:center; flex:none; }
+.jumang-app .orch__step { opacity:1; border-color:#e3ebe3; background:#f7faf7; }
+.jumang-app .orch__kind { color:#466b4b; }
+.jumang-app .orch__status em { color:#24603c; }
+.jumang-app .orch__controls { border-top:1px solid #e3ebe3; padding-top:16px; }
+.jumang-app .orch__controls button { background:#fff; color:#263a2c; border-color:#d6ddd0; border-radius:7px; }
+.jumang-app .orch__controls button.primary { color:#fff; background:#6f8f5f; }
+
+@media(max-width:1200px) {
+ .jumang-app .content--light .wb__body { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+ .jumang-app .content--light .wb__body > :last-child:nth-child(3) { grid-column:1 / -1; }
+ .jumang-app .top-bar__project-picker { min-width:240px; max-width:32vw; }
+ .jumang-app .top-bar__sub { display:none; }
+}
+@media(max-width:980px) {
+ .jumang-app .side-nav { width:72px; padding-inline:8px; background:#0a0f0d; }
+ .jumang-app .side-nav__back,.jumang-app .side-nav__brand > div,.jumang-app .side-nav__section-label,.jumang-app .side-nav__label,.jumang-app .nav-collapse { display:none; }
+ .jumang-app .side-nav__brand { justify-content:center; padding:0 0 24px; }
+ .jumang-app .side-nav__item { justify-content:center; padding-inline:8px; }
+ .jumang-app .side-nav__menu + .side-nav__section-label + .side-nav__menu { margin-top:18px; }
+ .jumang-app .top-bar { padding-inline:18px; }
+ .jumang-app .top-bar__user-meta { display:none; }
+ .jumang-app .content--light > .wb { padding:24px 18px 40px; }
+ .jumang-app .content--light .wb__body,.jumang-app .content--light .agent-two-column { display:flex; flex-direction:column; }
+ .jumang-app .content--light .wb__body > * { width:100%; flex:none; }
+ .jumang-app .content--light .cmd__agents { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media(max-width:640px) {
+ .jumang-app .top-bar { height:68px; min-height:68px; flex-direction:row; flex-wrap:wrap; align-content:center; gap:4px 8px; padding:5px 12px; }
+ .jumang-app .top-bar__brand { width:100%; }
+ .jumang-app .top-bar__title { max-width:100%; font-size:13px; }
+ .jumang-app .top-bar__right { width:100%; gap:6px; }
+ .jumang-app .top-bar__project-picker { width:100%; max-width:none; min-width:0; flex:1; }
+ .jumang-app .top-bar__project-select { min-width:0; width:0; }
+ .jumang-app .top-bar__new-project { white-space:nowrap; font-size:11px; }
+ .jumang-app .top-bar__delete-project { width:29px; height:29px; flex-basis:29px; }
+ .jumang-app .top-bar__user { display:none; }
+ .jumang-app .content--light .archive-form__grid { grid-template-columns:minmax(0,1fr); }
+ .jumang-app .content--light .archive-field--wide { grid-column:auto; }
+ .jumang-app .content--light :is(.agent-stat-grid,.agent-detail-stats,.budget-preview__stats,.agent-form-grid,.agent-form-row,.reviewed-upload-grid) { grid-template-columns:minmax(0,1fr); }
+ .jumang-app .content--light .wb__actions { justify-content:flex-start; }
+ .jumang-app .content--light .cmd__agents { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .jumang-app .orch__panel { width:calc(100vw - 72px); padding:16px; border-radius:0; }
+ .jumang-app .orch__step { grid-template-columns:minmax(0,1fr); gap:4px; }
+ .jumang-app .content--light .inline-field { flex-wrap:wrap; }
+}
+@media(max-height:760px) and (min-width:981px) {
+ .jumang-app .side-nav { padding-top:12px; }
+ .jumang-app .side-nav__brand { padding-bottom:12px; }
+ .jumang-app .content--light > .wb { padding-top:24px; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .jumang-app *, .jumang-app *::before, .jumang-app *::after { animation:none; transition:none; scroll-behavior:auto; }
+}
+.jumang-app :is(button,a,input,select,textarea):focus-visible { outline:2px solid #86a77c; outline-offset:2px; }
+
+body:has(.jumang-app) .document-preview-modal { --text-on-dark:#263a2c; --text-dim:#718276; --ai-gold:#466b4b; background:#f2f6f2; color:#263a2c; }
+body:has(.jumang-app) .document-preview-modal__shell { background:#f2f6f2; }
+body:has(.jumang-app) :is(.document-preview-modal__head,.document-preview-modal__foot) { background:#fff; border-color:#dce7dd; backdrop-filter:none; }
+body:has(.jumang-app) .document-preview-modal__editor-panel { background:#fff; border-color:#dce7dd; box-shadow:0 8px 24px rgba(35,67,44,.05); }
+body:has(.jumang-app) .document-preview-modal__editor { color:#263a2c; background:#fff; }
+body:has(.jumang-app) .document-preview-modal__toolbar { border-color:#dce7dd; }
+body:has(.jumang-app) .document-preview-modal__view-switch { background:#f2f6f2; }
+body:has(.jumang-app) .document-preview-modal__view-switch button.is-active { color:#466b4b; background:#edf5ed; }
+body:has(.jumang-app) .document-preview-modal__eyebrow { letter-spacing:0; }
+body:has(.jumang-app) .document-preview-modal__save-state.is-saved { color:#24603c; background:#edf5ed; }
+body:has(.jumang-app) .document-preview-modal__save-state:is(.is-pending,.is-saving,.is-warning) { color:#8a5d1b; background:#fff8e8; }
+body:has(.jumang-app) .document-preview-modal .wb-btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:4px 12px; min-height:29px; background:#fff; border:1px solid #d6ddd0; border-radius:7px; color:#263a2c; font-size:13px; }
+body:has(.jumang-app) .document-preview-modal__save-state.is-error { color:#a32c2c; background:#fff1ef; }
+@media(max-width:640px) { body:has(.jumang-app) .document-preview-modal__head-actions { flex-wrap:wrap; } }
+
+.jumang-app .content--light .budget-page__body { align-items:stretch; overflow:visible; padding-right:0; }
+.jumang-app .content--light .wb__body > * { min-width:0; max-width:100%; }
+.jumang-app .content--light :is(.budget-preview__table-wrap,.budget-preview-details__body,.agent-table-wrap,.ant-table-wrapper) { max-width:100%; }
+
+.jumang-app .content--workbench .gate-parcel-table .ant-table { background:#142219; color:#e4f0e7; }
+.jumang-app .content--workbench .gate-parcel-table .ant-table-thead > tr > th { background:#102017; color:#b7cbbd; border-color:#263b2b; }
+.jumang-app .content--workbench .gate-parcel-table .ant-table-tbody > tr > td { background:transparent; color:#e4f0e7; border-color:#263b2b; }
+.jumang-app .content--workbench .gate-parcel-table .ant-table-tbody > tr.ant-table-row:hover > td { background:#203227; }
+@media(max-width:980px) {
+ .jumang-app .content--workbench .wb--map { overflow:auto; padding:16px; gap:14px; }
+ .jumang-app .content--workbench .wb--map > .wb__body { display:flex; flex-direction:column; flex:none; gap:14px; }
+ .jumang-app .content--workbench .wb--map > .wb__body > * { width:100%; flex:none; min-width:0; }
+ .jumang-app .content--workbench .gate-scene { height:300px; min-height:300px; }
+ .jumang-app .content--workbench .wb--map > .wb__foot { position:static; margin:0; min-height:0; flex-direction:column; align-items:stretch; padding:14px; }
+ .jumang-app .content--workbench .wb--map .wb__foot-note { max-width:100%; }
+ .jumang-app .content--workbench .wb--map .wb__actions { justify-content:flex-start; }
+}
+
+.jumang-app .portal3d__drawer { top:0; right:0; bottom:0; width:min(720px,calc(100% - 32px)); border-radius:16px 0 0 16px; z-index:15; }
+.jumang-app .portal3d__drawer h2 { position:sticky; top:-14px; z-index:1; min-height:48px; margin:-14px -14px 0; padding:14px; background:#fff; border-bottom:1px solid #e3ebe3; font-size:16px; justify-content:flex-start; gap:10px; }
+.jumang-app .portal3d__close { order:-1; display:grid; place-items:center; width:29px; height:29px; padding:0; flex:none; }
+@media(max-width:980px) {
+ .jumang-app .portal3d__card { top:16px; left:16px; width:min(380px,calc(100% - 32px)); max-height:calc(100% - 210px); overflow:auto; }
+ .jumang-app .portal3d__card .stat-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .jumang-app .portal3d__cta { top:auto; bottom:124px; left:16px; right:16px; }
+ .jumang-app .portal3d__cta .wb-btn { max-width:100%; white-space:normal; }
+ .jumang-app .portal3d__pipeline { left:16px; right:16px; bottom:12px; max-height:96px; overflow:auto; }
+ .jumang-app .portal3d__hint { display:none; }
+ .jumang-app .portal3d__drawer { top:0; right:0; bottom:0; left:0; width:100%; border-radius:0; }
+}

@@ -1,0 +1,13 @@
+{
+  "projectName": "青岭演示林场森林质量提升示范项目",
+  "projectType": "森林抚育",
+  "constructionUnit": "示范市林业局",
+  "constructionLocation": "示范市青岭演示林场",
+  "plannedArea": "920",
+  "startDate": "2026-01-01",
+  "endDate": "2026-12-31",
+  "investment": "457.90",
+  "overallGoal": "改善林分结构，提升森林质量，形成可执行、可追溯的抚育作业安排。",
+  "deliveryScope": "作业设计说明书、工程量与概算表、小班成果数据包、落图成果清单。",
+  "sourceMode": "uat-simulated-input"
+}

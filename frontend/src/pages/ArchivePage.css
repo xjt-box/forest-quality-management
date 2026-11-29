@@ -1,0 +1,19 @@
+.archive-form__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 8px;
+  padding-top: 20px;
+  border-top: 1px solid #dce7dd;
+}
+
+.archive-form__footer .wb__foot-note {
+  flex: 1 1 240px;
+  max-width: 100%;
+}
+
+.archive-form__footer .wb__actions {
+  margin-left: auto;
+}

@@ -1,0 +1,57 @@
+{
+  "disease": "松材线虫病",
+  "administrativeLevel": "县级",
+  "coverageProvince": "江西省",
+  "checkedAt": "2026-09-28",
+  "coverageNote": "公告参数当前覆盖江西省，省外项目标记为“待核验”；补充当地公告后即可纳入判定。",
+  "sources": [
+    {
+      "event": "ACTIVE_BASELINE",
+      "noticeNumber": "国家林草局公告2025年第4号",
+      "signedAt": "2025-02-25",
+      "publishedAt": "2025-03-03",
+      "url": "https://www.forestry.gov.cn/c/www/gkzfwj/612545.jhtml"
+    },
+    {
+      "event": "REVOKE",
+      "noticeNumber": "国家林草局公告2026年第8号",
+      "signedAt": "2026-07-16",
+      "publishedAt": "2026-08-17",
+      "url": "https://www.forestry.gov.cn/lyj/1/gsgg/20260817/684773.html"
+    },
+    {
+      "event": "ADD",
+      "noticeNumber": "国家林草局公告2026年第9号",
+      "signedAt": "2026-07-16",
+      "publishedAt": "2026-08-17",
+      "url": "https://www.forestry.gov.cn/lyj/1/gsgg/20260817/684774.html"
+    }
+  ],
+  "baselineActiveRegions": [
+    { "city": "南昌市", "counties": ["新建区", "安义县", "进贤县"] },
+    { "city": "景德镇市", "counties": ["昌江区", "浮梁县", "乐平市"] },
+    { "city": "九江市", "counties": ["武宁县", "修水县", "永修县", "德安县", "都昌县", "瑞昌市", "共青城市", "庐山市"] },
+    { "city": "新余市", "counties": ["渝水区"] },
+    { "city": "鹰潭市", "counties": ["余江区", "贵溪市"] },
+    { "city": "赣州市", "counties": ["章贡区", "南康区", "赣县区", "信丰县", "大余县", "上犹县", "崇义县", "安远县", "定南县", "全南县", "宁都县", "于都县", "兴国县", "会昌县", "寻乌县", "瑞金市", "龙南市"] },
+    { "city": "吉安市", "counties": ["青原区", "吉安县", "吉水县", "永丰县", "泰和县", "遂川县", "万安县", "安福县", "永新县", "井冈山市"] },
+    { "city": "宜春市", "counties": ["袁州区", "奉新县", "万载县", "上高县", "宜丰县", "靖安县", "铜鼓县", "丰城市", "樟树市", "高安市"] },
+    { "city": "抚州市", "counties": ["临川区", "东乡区", "南城县", "黎川县", "南丰县", "崇仁县", "乐安县", "宜黄县", "金溪县", "资溪县", "广昌县"] },
+    { "city": "上饶市", "counties": ["信州区", "广丰区", "广信区", "玉山县", "铅山县", "横峰县", "弋阳县", "余干县", "鄱阳县", "万年县", "婺源县", "德兴市"] }
+  ],
+  "updates": [
+    {
+      "event": "REVOKE",
+      "noticeNumber": "国家林草局公告2026年第8号",
+      "regions": [
+        { "city": "九江市", "county": "共青城市" },
+        { "city": "宜春市", "county": "万载县" }
+      ]
+    },
+    {
+      "event": "ADD",
+      "noticeNumber": "国家林草局公告2026年第9号",
+      "regions": []
+    }
+  ]
+}
